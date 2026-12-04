@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный клуб - Березкина Софья</title>
+</head>
+<body>
+    <header>
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav aria-label="Главное меню">
+            <ul>
+                <li><a href="index.html">Обо мне</a></li>
+                <li><a href="hobby.html">Мои увлечения</a></li>
+                <li><a href="college.html">Мой колледж</a></li>
+                <li><a href="season.html">Любимое время года</a></li>
+                <li><a href="schedule.html">Расписание</a></li>
+                <li><a href="application.html">Заявка</a></li>
+                <li><a href="club.html">Клуб</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Учебный клуб</h1>
+
+        <section aria-labelledby="about-club">
+            <h2 id="about-club">О клубе</h2>
+            <p>Наш клуб объединяет студентов, интересующихся программированием. Мы собираемся каждую неделю, чтобы обсуждать новые технологии и делать совместные проекты.</p>
+        </section>
+
+        <article aria-labelledby="news-club">
+            <h2 id="news-club">Новость клуба</h2>
+            <p>В следующую пятницу состоится встреча, посвященная основам веб-дизайна. Приглашаются все желающие!</p>
+        </article>
+
+        <h2>Расписание встреч</h2>
+        <table border="1">
+            <caption>Ближайшие встречи клуба</caption>
+            <thead>
+                <tr>
+                    <th scope="col">День</th>
+                    <th scope="col">Тема</th>
+                    <th scope="col">Кабинет</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Пятница</td>
+                    <td>Веб-дизайн</td>
+                    <td>404</td>
+                </tr>
+                <tr>
+                    <td>Суббота</td>
+                    <td>Основы Python</td>
+                    <td>302</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Запись в клуб</h2>
+        <p>Внимание! Данные вымышленные и не сохраняются.</p>
+        <form action="club.html" method="get">
+            <p>
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="direction">Выберите направление:</label>
+                <select id="direction" name="direction" required>
+                    <option value="">-- Выберите --</option>
+                    <option value="web">Веб-разработка</option>
+                    <option value="python">Python</option>
+                </select>
+            </p>
+            <p>
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">Я согласен на обработку вымышленных данных</label>
+            </p>
+            <button type="submit">Отправить</button>
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Автор: Березкина Софья. Учебная практика УП.09.</p>
+    </footer>
+</body>
+</html>
