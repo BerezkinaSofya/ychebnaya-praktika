@@ -1,0 +1,75 @@
+
+html {
+    font-size: 16px; 
+}
+
+body {
+    background-color: #fef4ff; 
+    color: #000000; /* Темный текст */
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 1rem;
+    line-height: 1.6; 
+    margin: 0;
+    padding: 20px; 
+}
+
+
+h1, h2 {
+    color: #c383c9;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+p {
+    color: #424344;
+    max-width: 70ch; 
+}
+
+
+.site-note {
+    font-style: italic;
+}
+
+#top {
+    letter-spacing: 0.03em;
+}
+
+
+.main-nav a {
+    color: #af7baf; 
+    text-decoration: none; 
+}
+
+.main-nav a:hover {
+    color: #000000; 
+    text-decoration: underline;
+}
+
+
+.main-nav a:focus {
+    outline: 2px solid #424344;
+    outline-offset: 3px;
+}
+
+
+.page-footer p {
+    color: #996b97;
+    margin-top: 40px;
+    border-top: 1px solid #000000; 
+    padding-top: 10px;
+}
+
+
+.external-link {
+    color: #c383c9; 
+}
+
+.external-link:hover {
+    color: #000000;
+}
