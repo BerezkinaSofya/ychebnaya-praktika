@@ -23,7 +23,7 @@
 
     <main>
         <h1>Учебный клуб</h1>
-
+        
         <section aria-labelledby="about-club">
             <h2 id="about-club">О клубе</h2>
             <p>Наш клуб объединяет студентов, интересующихся программированием. Мы собираемся каждую неделю, чтобы обсуждать новые технологии и делать совместные проекты.</p>
@@ -31,55 +31,62 @@
 
         <article aria-labelledby="news-club">
             <h2 id="news-club">Новость клуба</h2>
-            <p>В следующую пятницу состоится встреча, посвященная основам веб-дизайна. Приглашаются все желающие!</p>
+            <p>Следующую пятницу состоится встреча, посвященная основам веб-дизайна. Приглашаются все желающие!</p>
         </article>
 
-        <h2>Расписание встреч</h2>
-        <table border="1">
-            <caption>Ближайшие встречи клуба</caption>
-            <thead>
-                <tr>
-                    <th scope="col">День</th>
-                    <th scope="col">Тема</th>
-                    <th scope="col">Кабинет</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Пятница</td>
-                    <td>Веб-дизайн</td>
-                    <td>404</td>
-                </tr>
-                <tr>
-                    <td>Суббота</td>
-                    <td>Основы Python</td>
-                    <td>302</td>
-                </tr>
-            </tbody>
-        </table>
+        <section aria-labelledby="schedule-club">
+            <h2 id="schedule-club">Расписание встреч</h2>
+            <table border="1">
+                <caption>Ближайшие встречи клуба</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">День</th>
+                        <th scope="col">Тема</th>
+                        <th scope="col">Кабинет</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Пятница</th>
+                        <td>Веб-дизайн</td>
+                        <td>404</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Суббота</th>
+                        <td>Основы Python</td>
+                        <td>302</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-        <h2>Запись в клуб</h2>
-        <p>Внимание! Данные вымышленные и не сохраняются.</p>
-        <form action="club.html" method="get">
-            <p>
-                <label for="name">Ваше имя:</label>
-                <input type="text" id="name" name="name" required>
-            </p>
-            <p>
-                <label for="direction">Выберите направление:</label>
-                <select id="direction" name="direction" required>
-                    <option value="">-- Выберите --</option>
-                    <option value="web">Веб-разработка</option>
-                    <option value="python">Python</option>
-                </select>
-            </p>
-            <p>
-                <input type="checkbox" id="agree" name="agree" required>
-                <label for="agree">Я согласен на обработку вымышленных данных</label>
-            </p>
-            <button type="submit">Отправить</button>
-        </form>
-
+        <section aria-labelledby="club-form">
+            <h2 id="club-form">Запись в клуб</h2>
+            <p>Внимание! Данные вымышленные и не сохраняются.</p>
+            
+            <form action="club.html" method="get">
+                <p>
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                
+                <p>
+                    <label for="direction">Выберите направление:</label>
+                    <select id="direction" name="direction" required>
+                        <option value="">-- Выберите --</option>
+                        <option value="web">Веб-разработка</option>
+                        <option value="python">Python</option>
+                    </select>
+                </p>
+                
+                <p>
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">Я согласен на обработку вымышленных данных</label>
+                </p>
+                
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
     </main>
 
     <footer>
